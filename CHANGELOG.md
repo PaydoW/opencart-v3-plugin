@@ -1,6 +1,12 @@
 # Changelog
 
-## 2.2.0 — unreleased (version fixed until release)
+## 2.2.1 — unreleased
+
+- Expanded the English setup guide with installation and update steps, exact admin field labels, mode-specific credentials, PayDo project and Checkout IPN configuration.
+- Added test-payment instructions, troubleshooting and manual-review guidance, including the limits of request-driven verification retries.
+- Documented release packaging and archive checks; updated the extension version to 2.2.1.
+
+## 2.2.0
 
 - Added support for card `transaction.id` callbacks, both v3 method-list response formats, and migration of existing invoice amount/currency data.
 - Prevented callback-only failure transitions, paid-order downgrades, and silent reuse of an invoice with a different payment method.
